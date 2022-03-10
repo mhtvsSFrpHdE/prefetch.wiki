@@ -11,6 +11,34 @@ You can either choose AGPL version or convert JDBM to compatible with what you a
 For virtual machine, deploy prefetch instance inside each of it.  
 For database, good luck with some SSHD solutions.
 
+## Any good tips for using SSHD?
+
+Turn off Windows prefetch can bring better SSHD cache hit:  
+Windows prefetch is a black box and very not configurable.
+
+With prefetch turn on, until disk idle, 7 GB were read from HDD.  
+With prefetch turn off, only 2.8 GB were read.  
+Less total read often let SSHD algorithm runs better for what data are really commonly used.
+
+By my experience, Windows prefetch just fill RAM cache with some trash that I never used.  
+For example, my Firefox program never being cached by prefetch:  
+Even this is the most commonly open-close-open-close program on my computer.  
+Each time I feel I need Firefox, Windows always read it from HDD and slow.
+
+You may improve cache hit rate from 60% to 89% by turn it off   
+on a 60 GB used space partition with 12 GB SSD cache.
+
+```
+regedit
+
+Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters
+
+EnablePrefetcher 3->0
+EnableSuperfetch 3->0
+
+and reboot
+```
+
 ## Compare to other solutions
 
 ### For SSHD software like (sort by name)
