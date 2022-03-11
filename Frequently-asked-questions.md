@@ -87,8 +87,7 @@ Disadvantages:
 Advantages:
 
 - Although this one use "by sector" algorithm,<br>
-  it can preload files you specified by command line.<br>
-  I'm planning to integrate "prefetch" with this one...
+  it can preload files you specified by command line.
 
 ### Special - eBoostr
 
@@ -111,11 +110,12 @@ Disadvantages:
 - No algorithm, rely on manually user config.
 - Not a driver level solution, rely on operating system cache mechanism.<br>
   Depending on platform, effect can differ.
+- Not work well with Diskeeper DRAM caching when RAM usage \> 80%.
 - Official build only support Windows platform.
 
 Advantages:
 
 - By use fully customized user config, indeed speed up Firefox startup.
-- Work on user level so can integrate with any other SSHD solutions and Diskeeper.<br>
+- Work on user level so can integrate with any other SSHD solutions.<br>
   Or called custom what to cache to benefit from SSHD.
 - Price.
