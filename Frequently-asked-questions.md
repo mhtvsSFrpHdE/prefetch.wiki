@@ -118,4 +118,5 @@ Advantages:
 - By use fully customized user config, indeed speed up Firefox startup.
 - Work on user level so can integrate with any other SSHD solutions.<br>
   Or called custom what to cache to benefit from SSHD.
+- Source code use Qt instead of platform specified API, cross-platform is possible.
 - Price.
