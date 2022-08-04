@@ -3,6 +3,8 @@
 The program has no error detection,  
 putting wrong value in prefetch.ini will crash the program.
 
+After learned all the syntax, go to [Best practice](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Best-practice) wiki page to see recommended usage.
+
 ## Basic
 
 ### Array
