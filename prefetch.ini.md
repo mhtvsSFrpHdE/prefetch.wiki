@@ -44,7 +44,7 @@ Same as `PrefetchFolder`.
 Use QRegExp as search method:
 
 ```
-QRegExp(<your value goes here>, Qt::CaseInsensitive, QRegExp::Wildcard);
+QRegExp(<your value goes here>, Qt::CaseInsensitive);
 ```
 
 ## AfterPrefetch - Array
