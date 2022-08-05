@@ -94,7 +94,7 @@ Advantages:
 Disadvantages:
 
 - Bad cache algorithm works only 10% of the time.<br>
-  For example, very prefer to cache image files, why?
+  For example, very prefer to cache picture jpg files, why?
 - Price.
 
 Advantages:
