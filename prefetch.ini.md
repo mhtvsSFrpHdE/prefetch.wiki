@@ -108,3 +108,28 @@ You can create multiple instance for different folder types.
 ### PrefetchInterval
 
 Seconds, set to 60 for prefetch every minute.
+
+### ReadThreadPriority
+
+Set to `LowestPriority` may help with reduce impact to other running process.  
+The setting only effect read process but not scan folder.  
+Currently, I see no necessary to change priority of scan folder.  
+If you need this feature, create an issue to let me know.
+
+String, but value MUST BE one of the valid, case-sensitive values:
+
+- IdlePriority
+- LowestPriority
+- LowPriority
+- NormalPriority
+- HighPriority
+- HighestPriority
+- TimeCriticalPriority
+- InheritPriority
+
+Example:
+```
+ReadThreadPriority=LowestPriority
+```
+
+See [Qt Thread document](https://doc.qt.io/archives/qt-4.8/qthread.html#Priority-enum) for more information.
