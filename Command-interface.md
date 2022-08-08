@@ -20,6 +20,10 @@ But current prefetch will continue to end. Soon this bug will be fixed.
 
 ### resume
 
+This command must run after scan folder, or make sure no active scan folder is running.  
+Otherwise, two thread will end up to access same variable,  
+finally trigger a null or array out of bounds unhandled exception to crash the software.
+
 Try to tell software resume prefetch, unfinished prefetch interval will not reserve.  
 For example, prefetch pause at interval timer 65/90 seconds,  
 after resume requested, the rest of 90-65=25 seconds will discard,  
