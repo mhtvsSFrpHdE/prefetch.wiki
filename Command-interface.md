@@ -15,8 +15,7 @@ It depends on luck.
 
 ### pause
 
-Try to tell software pause prefetch, equivalent to set next prefetch interval to infinity.  
-But current prefetch will continue to end. Soon this bug will be fixed.
+Try to tell software pause prefetch, equivalent to set next prefetch interval to infinity.
 
 ### resume
 
