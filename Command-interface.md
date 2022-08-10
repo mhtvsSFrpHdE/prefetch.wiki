@@ -15,7 +15,8 @@ It depends on luck.
 
 ### pause
 
-Try to tell software pause prefetch, equivalent to set next prefetch interval to infinity.
+Try to tell software pause prefetch, equivalent to set next prefetch interval to infinity.  
+If prefetch is running, the rest of thread still in thread pool will skip to run.
 
 ### resume
 
