@@ -133,3 +133,10 @@ ReadThreadPriority=LowestPriority
 ```
 
 See [Qt Thread document](https://doc.qt.io/archives/qt-4.8/qthread.html#Priority-enum) for more information.
+
+## Instance
+
+### Name
+
+Identify prefetch instance when start multiple instance with different config file.  
+The value will show in tray icon menu.
