@@ -1,6 +1,6 @@
 # Command interface
 
-Start from version 2.2, you can type command to stdin to effect software behavior,  
+Start from version 2.2, you can type command to stdin to affect software behavior,  
 without have to restart or close.
 
 ## Basic
