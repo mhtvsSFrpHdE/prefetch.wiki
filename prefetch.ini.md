@@ -15,6 +15,11 @@ Some setting group used to read multiple values together, called array.
 - Key name is not matter, you can add your own
 - One key have one value, for multiple value, add new key for it
 
+### Bool
+
+Only case-sensitive `true` or `false` is suggested value,  
+you may still try some no guarantee fancy stuff.
+
 ## Command line arguments
 
 ### \*.ini
@@ -140,3 +145,17 @@ See [Qt Thread document](https://doc.qt.io/archives/qt-4.8/qthread.html#Priority
 
 Identify prefetch instance when start multiple instance with different config file.  
 The value will show in tray icon menu.
+
+### StartToTray - Bool
+
+Start without console window, you can still re-open console window by [Show or hide console window](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Tray-icon-interface#show-or-hide-console-window)
+
+### MinimizeToTray - Bool
+
+If set to true, when click on console window title bar minimize button, window will hide.  
+You can still double-click to hide window if set to false.
+
+### MaximumBlockCount
+
+How many lines of log output will reserve in RAM.  
+As a background service, it can generate vast amount of log by time.
