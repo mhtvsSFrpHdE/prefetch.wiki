@@ -1,7 +1,13 @@
 # Command interface
 
-Start from version 2.2, you can type command to stdin to affect software behavior,  
+Start from 2.2, you can type command to stdin to affect software behavior,  
 without have to restart or close.
+
+Start from 2.5, the os native console replaced by a Qt window.  
+There is no runtime option to show os native console.  
+However, you can still compile with console and set start to tray to emulate early version behavior.  
+In this case, the stdin interface is available.  
+See `Source\Define\define.h\CONSOLE_ENABLED` for more details.
 
 ## Basic
 
