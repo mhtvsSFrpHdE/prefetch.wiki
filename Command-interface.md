@@ -28,3 +28,7 @@ Try to tell software resume prefetch, unfinished prefetch interval will not rese
 For example, prefetch pause at interval timer 65/90 seconds,  
 after resume requested, the rest of 90-65=25 seconds will discard,  
 and start a new round of prefetch immediately.
+
+### exit
+
+Destroy any running status and exit, should be same as click on close window button.
