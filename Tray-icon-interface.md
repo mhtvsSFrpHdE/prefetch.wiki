@@ -10,3 +10,12 @@ Same as https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#pause
 ## Resume
 
 Same as https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#resume
+
+## Show or hide console window
+
+Double-click on tray icon.  
+The term "hide" is acted like "minimize to tray".
+
+## Exit
+
+Same as https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#exit
