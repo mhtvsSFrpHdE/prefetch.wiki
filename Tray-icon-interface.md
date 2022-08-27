@@ -13,8 +13,7 @@ Same as https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#resume
 
 ## Show or hide console window
 
-Double-click on tray icon.  
-The term "hide" is acted like "minimize to tray".
+Same as https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#traydc
 
 ## Exit
 
