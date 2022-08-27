@@ -144,7 +144,7 @@ See [Qt Thread document](https://doc.qt.io/archives/qt-4.8/qthread.html#Priority
 ### Name
 
 Identify prefetch instance when start multiple instance with different config file.  
-The value will show in tray icon menu.
+The value will show in tray icon menu and console title bar.
 
 ### StartToTray - Bool
 
