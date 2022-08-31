@@ -7,6 +7,10 @@ After learned all the syntax, go to [Best practice](https://github.com/mhtvsSFrp
 
 ## Basic
 
+### Optional
+
+It's fine to not change the default value, even if the value looks pretty strange.
+
 ### Array
 
 Some setting group used to read multiple values together, called array.
@@ -159,3 +163,19 @@ You can still double-click to hide window if set to false.
 
 How many lines of log output will reserve in RAM.  
 As a background service, it can generate vast amount of log by time.
+
+### Font - Optional
+
+Override Qt default font family. The font name can copy from `notepad.exe`'s font setting.
+
+### FontSize
+
+Font size, use Qt point size as unit.  
+Will first divide by 72, then multiply by 96 to generate Qt pixel size.
+
+The value will give to `QApplication::setFont()`,  
+so it will work on everything, not just the console.
+
+### ZoomLevel
+
+DPI scale multiplier, the value effect all UI element size and position.
