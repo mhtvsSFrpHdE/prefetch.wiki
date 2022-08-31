@@ -26,18 +26,9 @@ Even this is the most commonly open-close-open-close program on my computer.
 Each time I feel I need Firefox, Windows always read it from HDD and slow.
 
 You may improve cache hit rate from 60% to 89% by turn it off   
-on a 60 GB used space partition with 12 GB SSD cache.
-
-```
-regedit
-
-Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters
-
-EnablePrefetcher 3->0
-EnableSuperfetch 3->0
-
-and reboot
-```
+on a 60 GB used space partition with 12 GB SSD cache.  
+To do this, simply disable "SysMain" Windows service.  
+I don't see any side effect on my gaming PC even two months has passed.
 
 ## Compare to other solutions
 
