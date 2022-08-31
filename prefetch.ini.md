@@ -19,6 +19,10 @@ Some setting group used to read multiple values together, called array.
 - Key name is not matter, you can add your own
 - One key have one value, for multiple value, add new key for it
 
+### Int
+
+`1`, `2`, `3`... Numbers with no decimal points.
+
 ### Bool
 
 Only case-sensitive `true` or `false` is suggested value,  
@@ -82,7 +86,7 @@ a folder where `prefetch.exe` is stored, or Example 2 will not work for unknown 
 
 ## Thread
 
-### MaxThreadCount
+### MaxThreadCount - Int
 
 Set to 0 to use all available CPU cores.
 
@@ -93,7 +97,7 @@ in this case, 2, 4 or 8 threads can faster than 16 threads.
 
 There is no known best value of this setting.
 
-### RescanInterval
+### RescanInterval - Int
 
 Set when to rescan files from folder.  
 Example:
@@ -114,7 +118,7 @@ For files not often change (\*.dll, \*.exe, etc), set to 0.
 For user data, set to 1.  
 You can create multiple instance for different folder types.
 
-### PrefetchInterval
+### PrefetchInterval - Int
 
 Seconds, set to 60 for prefetch every minute.
 
@@ -159,7 +163,7 @@ Start without console window, you can still re-open console window by [Show or h
 If set to true, when click on console window title bar minimize button, window will hide.  
 You can still double-click to hide window if set to false.
 
-### MaximumBlockCount
+### MaximumBlockCount - Int
 
 How many lines of log output will reserve in RAM.  
 As a background service, it can generate vast amount of log by time.
@@ -168,7 +172,7 @@ As a background service, it can generate vast amount of log by time.
 
 Override Qt default font family. The font name can copy from `notepad.exe`'s font setting.
 
-### FontSize
+### FontSize - Int
 
 Font size, use Qt point size as unit.  
 Will first divide by 72, then multiply by 96 to generate Qt pixel size.
@@ -176,6 +180,19 @@ Will first divide by 72, then multiply by 96 to generate Qt pixel size.
 The value will give to `QApplication::setFont()`,  
 so it will work on everything, not just the console.
 
-### ZoomLevel
+### PrintOffset - Int
 
-DPI scale multiplier, the value effect all UI element size and position.
+When print information to console, scroll to bottom is necessary to view latest information.  
+Default scroll to bottom will leave two empty line in text view.  
+The value control how many lines to roll back in order to remove the empty line.
+
+The offset amount can variety depending on font size to get optimal result, so it becomes a config.
+
+### ZoomLevel - Int
+
+DPI scale multiplier, the value effect all UI element size and position.  
+The value will divide by 100.
+
+- `100` / 100 = 1x
+- `150` / 100 = 1.5x
+- `200` / 100 = 2x
