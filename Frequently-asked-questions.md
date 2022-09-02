@@ -78,6 +78,11 @@ Look at the task manager, if disk utilize go to 100%, you are good to go.
 If disk utilize not go to 100%, then it's the disk to wait CPU,  
 in this case, your CPU is weak, do not enable compression.
 
+I have a fancy idea that is do `XPRESS4K (fastest and default value)` to each file,  
+once they got a modification, they will be uncompressed,  
+and never compress anymore to avoid future write fragment.  
+But this idea is not yet tested.
+
 ### Defrag
 
 Good modern defrag algorithm will move files under same folder along together.  
