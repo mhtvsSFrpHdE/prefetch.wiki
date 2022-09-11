@@ -163,6 +163,13 @@ Start without console window, you can still re-open console window by [Show or h
 If set to true, when click on console window title bar minimize button, window will hide.  
 You can still double-click to hide window if set to false.
 
+### TrayMenuMinimalWidth - Int
+
+Default tray menu may not have enough width space to show custom tray menu text.  
+Increase this value depending on your key name.  
+For example, `100` should enough for default tray menu,  
+but if add an extra menu `StartFirefox`, the value may set to `200` or more.
+
 ### MaximumBlockCount - Int
 
 How many lines of log output will reserve in RAM.  
@@ -196,3 +203,23 @@ The value will divide by 100.
 - `100` / 100 = 1x
 - `150` / 100 = 1.5x
 - `200` / 100 = 2x
+
+## CustomTrayMenu - Array
+
+Use this config group to add custom tray menu.
+
+Same as `AfterPrefetch`, so the explorer example is suggest.  
+Key name is the text to show in tray menu.  
+When clicked, value will send to [run](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#run) command.
+
+Example:
+```
+[CustomTrayMenu]
+StartFirefox=explorer Firefox.lnk
+ClearRam=explorer Memreduct.lnk
+```
+
+Example with not use custom tray menu:
+```
+[CustomTrayMenu]
+```
