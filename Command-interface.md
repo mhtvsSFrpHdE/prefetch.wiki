@@ -9,15 +9,13 @@ However, you can still compile with console and set start to tray to emulate ear
 In this case, the stdin interface is available.  
 See `Source\Define\define.h\CONSOLE_ENABLED` for more details.
 
-## Basic
-
-All command name are case-sensitive.
-
-## Status
-
 These command just change some status variable,  
 but have no "coercion" to force things to happen.  
 It depends on luck.
+
+## Basic
+
+All command name are case-sensitive.
 
 ### pause
 
