@@ -40,3 +40,29 @@ FirefoxProgramFiles=C:\\Program Files\\Mozilla Firefox
 [PriorityIncludePattern]
 FirefoxFiles=firefox.exe$|\\.ja$|\\.db-wal$|\\.js$|\\.filter$|\\.baklz4$|\\.stash$|\\.sbstore$|\\.jsonlz4$|\\.xpi$|\\.little$|\\.ico$|\\.mozlz4$|\\.lock$|\\.ini$|\\.mdb$|\\.test$|\\.dll$|\\.sqlite-wal$|\\.ttf$|\\.json$|\\.DLL$|\\.sqlite-shm$|\\.info$|\\.tmp$|\\.default$|\\.txt$|\\.metadata$|\\.sqlite$|\\.log$|\\.lz4$|\\.vlpset$|\\.bin$|\\.css$|\\.db$|\\.sqlite-journal$|\\.list$|\\.files$|\\.db-journal$|\\.dat$
 ```
+
+## Clear standby list
+Other real world program may abuse the standby list.  
+I had an example at [issue 6](https://github.com/mhtvsSFrpHdE/prefetch/issues/6):  
+The Steam download can fill standby list without release after task complete.
+
+Rather than reboot computer, use [memreduct](https://github.com/henrypp/memreduct) may or may not worth.  
+This one has a constantly updated statistics and can't be disabled.  
+Good news: memreduct support command line options to clear standby list and quit.
+
+Start from prefetch version `2.8`, you can use custom tray menu feature to launch memreduct:
+
+1. Open memreduct as administrator, goto File\Settings\Memory cleaning
+1. Uncheck all but check `Standby list* (vista+)`
+1. Create a shortcut `memreduct.lnk` to memreduct.exe
+1. Right-click the shortcut\Properties\Advanced\Check Run as administrator
+1. Modify Target, append ` -clean` after `memreduct.exe`
+1. Put the shortcut together with `prefetch.exe`
+1. In `prefetch.ini`, edit `[CustomTrayMenu]`
+```
+[CustomTrayMenu]
+Clear cache=explorer memreduct.lnk
+```
+Run `prefetch.exe`, right click on tray icon, click on `Clear cache` to use memreduct.
+
+If you have an operating system before Vista, you can use your own memory cleaning tool chain.
