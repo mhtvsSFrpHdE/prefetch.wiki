@@ -11,7 +11,7 @@ See `Source\Define\define.h\CONSOLE_ENABLED` for more details.
 
 ## Basic
 
-All command are case-sensitive.
+All command name are case-sensitive.
 
 ## Status
 
@@ -42,3 +42,18 @@ and start a new round of prefetch immediately.
 ### exit
 
 Destroy any running status and exit, should be same as click on close window button.
+
+
+## Parameter
+
+These command name are case-sensitive, parameter are not case-sensitive.  
+Command name and parameter often split by space.
+
+### run
+
+Open third party exe.
+
+Example:
+```
+run explorer Firefox.lnk
+```
