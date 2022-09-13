@@ -138,7 +138,9 @@ String, but value MUST BE one of the valid, case-sensitive values:
 - HighPriority
 - HighestPriority
 - TimeCriticalPriority
-- InheritPriority
+
+Notice that there is no `InheritPriority`. Qt refuse to accept this value say  
+`QThread::setPriority: Argument cannot be InheritPriority`.
 
 Example:
 ```
