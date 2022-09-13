@@ -106,7 +106,7 @@ Example:
 - 1 to rescan everytime
 - 2 and more to rescan every a period of times
 
-After folder scanned, all file path founded will cache to RAM,  
+After folder scanned, all file path founded will cache to RAM and ini,  
 so future prefetch no need to scan what files to prefetch again,  
 but prefetch them directly.
 
@@ -117,6 +117,11 @@ file path cache will be erased and rescan from folder.
 For files not often change (\*.dll, \*.exe, etc), set to 0.  
 For user data, set to 1.  
 You can create multiple instance for different folder types.
+
+Scan folder can be a really expensive operation,  
+so non-volatile ini cache is introduced in version `3.0`.  
+Turn on RescanInterval can dramatically **DECREASE** performance in some case.  
+See [Access control](https://stackoverflow.com/questions/1192951/quicker-quickest-way-to-get-number-of-files-in-a-directory-with-over-200-000) for more information.
 
 ### PrefetchInterval - Int
 
