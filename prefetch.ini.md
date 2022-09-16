@@ -19,6 +19,11 @@ Some setting group used to read multiple values together, called array.
 - Key name is not matter, you can add your own
 - One key have one value, for multiple value, add new key for it
 
+### StringArray
+
+Some setting is multiple values correspond to one key,  
+often split by comma `,`, but may be exceptions exist, though.
+
 ### Int
 
 `1`, `2`, `3`... Numbers with no decimal points.
@@ -210,6 +215,25 @@ The value will divide by 100.
 - `100` / 100 = 1x
 - `150` / 100 = 1.5x
 - `200` / 100 = 2x
+
+## MainWindow
+
+### Position - StringArray Optional
+
+First value is `X`, second is `Y`.  
+The value decide by Qt by default.
+
+### Size - StringArray
+
+First value is `width`, second is `height`.  
+The window can't be resize below size set here.
+
+### Resizable - Bool
+
+If set to `true`, you can drag on window border to resize.  
+When resize, most UI element should scale with new size.
+
+If set to `false`, window will not respond to resize.
 
 ## CustomTrayMenu - Array
 
