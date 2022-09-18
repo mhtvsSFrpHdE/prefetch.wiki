@@ -45,7 +45,7 @@ but GUI will freeze until queued prefetch task complete.
 There's a delay between "pause request" and "wait all done".
 
 You can either type `pause` and wait prefetch enter `Idle` status before do `expiresc`  
-to prevent GUI hang. But just don't do it during prefetch.
+to prevent GUI hang. But just don't do it during prefetch instead of try fancy stuff.
 
 ### exit
 
