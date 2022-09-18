@@ -9,9 +9,7 @@ However, you can still compile with console and set start to tray to emulate ear
 In this case, the stdin interface is available.  
 See `Source\Define\define.h\CONSOLE_ENABLED` for more details.
 
-These command just change some status variable,  
-but have no "coercion" to force things to happen.  
-It depends on luck.
+You can crash the program if a command is misused.
 
 ## Basic
 
@@ -36,6 +34,18 @@ and start a new round of prefetch immediately.
 ### traydc
 
 "tray-double-click", show or hide console window, or called "minimize to tray".
+
+### expiresc
+
+Send `pause` command and wait to idle, delete scan cache, restart prefetch.
+
+This command is designed to run on idle.  
+Even by coincidence, it's allow to run during prefetch,  
+but GUI will freeze until queued prefetch task complete.  
+There's a delay between "pause request" and "wait all done".
+
+You can either type `pause` and wait prefetch enter `Idle` status before do `expiresc`  
+to prevent GUI hang. But just don't do it during prefetch.
 
 ### exit
 
