@@ -11,9 +11,9 @@ See `Source\Define\define.h\CONSOLE_ENABLED` for more details.
 
 You can crash the program if a command is misused.
 
-## Basic
+## Basic - TrayMenu
 
-All command name are case-sensitive.
+All command name are case-sensitive. Also available in tray menu.
 
 ### pause
 
@@ -35,6 +35,15 @@ and start a new round of prefetch immediately.
 
 "tray-double-click", show or hide console window, or called "minimize to tray".
 
+### exit
+
+Destroy any running status and exit, should be same as click on close window button.
+
+## Basic - Advanced
+
+These command are hard to use, have higher risk to crash the program,  
+so not provided in tray menu.
+
 ### expiresc
 
 Send `pause` command and wait to idle, delete scan cache, restart prefetch.
@@ -46,11 +55,6 @@ There's a delay between "pause request" and "wait all done".
 
 You can either type `pause` and wait prefetch enter `Idle` status before do `expiresc`  
 to prevent GUI hang. But just don't do it during prefetch instead of try fancy stuff.
-
-### exit
-
-Destroy any running status and exit, should be same as click on close window button.
-
 
 ## Parameter
 
