@@ -83,6 +83,11 @@ once they got a modification, they will be uncompressed,
 and never compress anymore to avoid future write fragment.  
 But this idea is not yet tested.
 
+For more information about new compress algorithm, see:  
+https://github.com/IridiumIO/CompactGUI/wiki/Important-Information  
+You may also find the software is useful:  
+https://github.com/IridiumIO/CompactGUI
+
 ### Defrag
 
 Good modern defrag algorithm will move files under same folder along together.  
