@@ -216,6 +216,17 @@ The value will divide by 100.
 - `150` / 100 = 1.5x
 - `200` / 100 = 2x
 
+### Language - Optional
+
+Override system language detected by Qt.  
+If specified translate file not found: try to load system language.  
+If system language translate file also not found: try to load English translate file.
+
+String, but value should be one of the valid, case-sensitive format:
+
+- en_US
+- zh_CN
+
 ## MainWindow
 
 ### Position - StringArray Optional
