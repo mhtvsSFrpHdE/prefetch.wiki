@@ -37,3 +37,7 @@ I don't see any side effect on my gaming PC even two months has passed.
 ## HDD ultimate performance guide
 
 https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_HDD-ultimate-performance-guide
+
+## Contribute
+
+https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_Contribute
