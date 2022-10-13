@@ -228,6 +228,19 @@ String, but value should be one of the valid, case-sensitive format:
 - en_US
 - zh_CN
 
+### TranslateFolder - Optional
+
+Override default translate file location.  
+Default is `translate`.
+
+Example:
+- `TranslateFolder=<your value>`  
+  `qGuiApplication->applicationDirPath() + "/<your value goes here>/prefetch"`  
+  `C:\Prefetch\<your value>\prefetch`
+- `TranslateFolder=foo`  
+  `qGuiApplication->applicationDirPath() + "/foo/prefetch"`  
+  `C:\Prefetch\foo\prefetch`
+
 ## MainWindow
 
 ### Position - StringArray Optional
