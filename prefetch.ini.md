@@ -131,7 +131,11 @@ See [Access control](https://stackoverflow.com/questions/1192951/quicker-quickes
 
 ### PrefetchInterval - Int
 
-Seconds, set to 60 for prefetch every minute.
+Seconds, set to 60 for prefetch every minute.  
+Of course, the prefetch interval is as long as possible until you hit a lot of cache miss.  
+You may want to try value from low, then double the value every day to close to the limit.
+
+For example, 90 -> 180 -> 360...
 
 ### ReadThreadPriority
 
