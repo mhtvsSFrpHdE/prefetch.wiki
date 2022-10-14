@@ -69,3 +69,13 @@ Example:
 ```
 run explorer Firefox.lnk
 ```
+
+### lang
+
+Switch to another translate file.
+
+Example:
+```
+lang en_US
+lang zh_CN
+```
