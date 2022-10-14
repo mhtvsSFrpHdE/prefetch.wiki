@@ -72,7 +72,9 @@ run explorer Firefox.lnk
 
 ### lang
 
-Switch to another translate file.
+Switch to another translate file.  
+Use language name as parameter.  
+See [prefetch.ini\Language](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#language---optional) for more details
 
 Example:
 ```
