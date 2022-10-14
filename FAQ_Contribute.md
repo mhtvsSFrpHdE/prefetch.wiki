@@ -7,6 +7,7 @@ Install `Qt Linguist` to compile translate source code to release file.
 ### Update exist translate
 
 Click on "File\Open", select multiple file to open, `prefetch_en_US.ts` and your language one.  
+They are located at `qpp\prefetch\Source\Translate\File`.  
 Press `Ctrl+Enter` after finished a translation to mark it available.  
 If a translation is not "available", the English version will be used,  
 so you don't need to translate all at once.  
