@@ -75,7 +75,8 @@ Same as `PrefetchFolder` and something to notice:
 
 ```
 Example1=\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" https://www.mozilla.org
-Example2=explorer Firefox.lnk
+Example2=explorer .\\Firefox.lnk
+Example3=explorer C:\\Firefox.lnk
 ```
 
 Example1 shows how do you put space in exe path and pass arguments,  
@@ -85,10 +86,15 @@ Example2 shows a smart way to isolate details from `prefetch`:
 
 - Create or copy a lnk shortcut along with `prefetch.exe`
 - Remove space from lnk name
-- Write `explorer ` before lnk name in `prefetch.ini`
+- Write `explorer .\\` before lnk name in `prefetch.ini`
 
 If you use Task Scheduler, remeber to specify `Start in (optional)` under Action,  
 a folder where `prefetch.exe` is stored, or Example 2 will not work for unknown reason.
+
+Start from Windows 10 22H2,  
+explorer may look for lnk file from start menu or somewhere else,  
+instead of look from working directory by first.  
+So specify the path is necessary if you don't use full path like Example 3.
 
 ## Thread
 
@@ -275,8 +281,8 @@ When clicked, value will send to [run](https://github.com/mhtvsSFrpHdE/prefetch/
 Example:
 ```
 [CustomTrayMenu]
-StartFirefox=explorer Firefox.lnk
-ClearRam=explorer Memreduct.lnk
+StartFirefox=explorer .\\Firefox.lnk
+ClearRam=explorer .\\Memreduct.lnk
 ```
 
 Example with not use custom tray menu:
