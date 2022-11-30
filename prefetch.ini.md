@@ -170,6 +170,39 @@ ReadThreadPriority=LowestPriority
 
 See [Qt Thread document](https://doc.qt.io/archives/qt-4.8/qthread.html#Priority-enum) for more information.
 
+### ReadBufferSize - Int
+
+Size in MB. Greater than `0` to enable read buffer, for example, `64`.
+
+With a buffer, you got both advantages and disadvantages.  
+I have no knowledge to suggest which one is faster.
+
+#### 32 bit RAM limit
+
+When PrefetchFolder approximate >= 2 GB, program may crash, or some files are skipped.  
+- `true`: Able to prefetch >= 2 GB files  
+- `false`: Files can randomly skip when RAM failed to allocate, or even crash the program
+
+#### RAM overhead
+
+When a file is done prefetch, allocated variable RAM will release.  
+A bigger file will waste more RAM, because released RAM remains empty.
+- `true`: During prefetch process, RAM usage is fixed, not affected by file size  
+  A small read buffer can help to reduce RAM waste **only in some case**:  
+  If all of your files below 1 MB, enable a 64 MB buffer is completely overkill.  
+  Set to `0` instead.
+- `false`: Depends on file size, waste can happen
+
+#### I/O overhead
+
+Read same file with more than 1 request adds milliseconds to an HDD.
+- `true`: Depends on file size and buffer size, multiple read request on same file can happen
+- `false`: One request a whole file
+
+#### CPU core cache overhead
+- `true`: Threads share same variable
+- `false`: Threads have their own variable, so no sync between cores is required
+
 ## Instance
 
 ### Name
