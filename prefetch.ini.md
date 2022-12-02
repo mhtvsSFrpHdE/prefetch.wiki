@@ -22,7 +22,7 @@ Some setting group used to read multiple values together, called array.
 [PriorityIncludePattern]
 ```
 - Config under this group is key/value pair
-- Key name is not matter, you can add your own
+- Key name is not matter, you can add your own, just to be unique
 - One key have one value, for multiple value, add new key for it
 
 
