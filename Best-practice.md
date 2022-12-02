@@ -64,7 +64,7 @@ Start from prefetch version `2.8`, you can use custom tray menu feature to launc
 1. In `prefetch.ini`, edit `[CustomTrayMenu]`
 ```
 [CustomTrayMenu]
-Clear cache=explorer memreduct.lnk
+Clear cache=explorer .\\memreduct.lnk
 ```
 Run `prefetch.exe`, right click on tray icon, click on `Clear cache` to use memreduct.
 
