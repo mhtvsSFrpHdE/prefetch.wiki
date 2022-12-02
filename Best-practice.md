@@ -4,6 +4,8 @@ Version 1.3 rely on manually rule, depending on software and user knowledge, res
 For example, many files are prefetch to RAM, however the software doesn't need these files in the end.
 
 ## Version 2.0 way
+There are [ExcludeFolder](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#excludefolder---array) and [PriorityIncludePattern](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#priorityincludepattern---array) to help filter out unwanted files.
+
 I found sysinternals `procmon.exe` Process Monitor,  
 it can record every file a process ever accessed during startup.
 
@@ -18,6 +20,7 @@ Use Firefox as example, download and open procmon, change filter to these:
 1. Make sure Firefox is not run, click clear button to delete exist record
 1. Start Firefox, wait until you feel Firefox is stopped reading disk
 1. Click save button to save csv
+1. Get [ParseProcmonLog.py](https://github.com/mhtvsSFrpHdE/prefetch/blob/master/qpp/prefetch/Tool/ParseProcmonLog.py), tested under `python 3.9.10`.
 1. Run `python ParseProcmonLog.py Logfile.CSV firefox.exe path.txt`  
     The result will save to `path.txt`, it's a regex pattern.
 1. Open `prefetch.ini`, add all Firefox program files folder  
