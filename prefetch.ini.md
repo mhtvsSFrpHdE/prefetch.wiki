@@ -15,10 +15,16 @@ It's fine to not change the default value, even if the value looks pretty strang
 
 Some setting group used to read multiple values together, called array.
 
+- **CAN BE EMPTY** if you don't need, delete all lines under the group.
+```
+// Empty example
+[ExcludeFolder]
+[PriorityIncludePattern]
+```
 - Config under this group is key/value pair
 - Key name is not matter, you can add your own
 - One key have one value, for multiple value, add new key for it
-- Can be empty if you don't need, delete all lines under the group.
+
 
 ### StringArray
 
@@ -50,21 +56,28 @@ new QSettings(QCoreApplication::applicationDirPath() + "/" + <your value goes he
 
 ## PrefetchFolder - Array
 
-Array and:
+Folders to prefetch.  
+**READ FIRST!** -> [Array](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#array) and:
 
 - Path splitter must be escaped, like `C:\\`
 
 ## ExcludeFolder - Array
 
+Folders inside PrefetchFolder, but don't want to prefetch.  
 Same as `PrefetchFolder`.
+
+**READ FIRST!** -> [Array](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#array)
 
 ## PriorityIncludePattern - Array
 
+Files inside ExcludeFolder, but still wish to prefetch.  
 Use QRegExp as search method:
 
 ```
 QRegExp(<your value goes here>, Qt::CaseInsensitive);
 ```
+
+**READ FIRST!** -> [Array](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#array)
 
 ## AfterPrefetch - Array
 
