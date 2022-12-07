@@ -1,18 +1,12 @@
 # Frequently asked questions
 
-## Can I use source code for...
+## Compare to other solutions
 
-Start from 1.3 (not include 1.3), source code publish under "JDBM License" together with AGPL.  
-See https://github.com/mhtvsSFrpHdE/jdbm-license/blob/main/LICENSE_JDBM  
-You can either choose AGPL version or convert JDBM to compatible with what you are using.
+https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_Compare-to-other-solutions
 
 ## Crash when prefetch >= 2 GB files (32 bit out of memory)
 
 Checkout [ReadBufferSize](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#readbuffersize---int).
-
-## Compare to other solutions
-
-https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_Compare-to-other-solutions
 
 ## This is file based, how to selective cache virtual machine disk file or database?
 
@@ -45,3 +39,9 @@ https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_HDD-ultimate-performance-guide
 ## Contribute
 
 https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_Contribute
+
+## Can I use source code for...
+
+Start from 1.3 (not include 1.3), source code publish under "JDBM License" together with AGPL.  
+See https://github.com/mhtvsSFrpHdE/jdbm-license/blob/main/LICENSE_JDBM  
+You can either choose AGPL version or convert JDBM to compatible with what you are using.
