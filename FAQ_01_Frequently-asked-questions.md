@@ -6,6 +6,10 @@ Start from 1.3 (not include 1.3), source code publish under "JDBM License" toget
 See https://github.com/mhtvsSFrpHdE/jdbm-license/blob/main/LICENSE_JDBM  
 You can either choose AGPL version or convert JDBM to compatible with what you are using.
 
+## Crash when prefetch >= 2 GB files (32 bit out of memory)
+
+Checkout [ReadBufferSize](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#readbuffersize---int).
+
 ## Compare to other solutions
 
 https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_Compare-to-other-solutions
