@@ -1,7 +1,10 @@
 # prefetch.ini
 
 The program has no error detection,  
-putting wrong value in prefetch.ini will crash the program.
+putting wrong value in prefetch.ini will crash the program.  
+
+The program has no built-in values, leave unused values in config file even if not need to modify.  
+Better to start from edit installed file, or duplicate it instead of start from scratch.
 
 After learned all the syntax, go to [Best practice](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Best-practice) wiki page to see recommended usage.
 
