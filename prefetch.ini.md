@@ -17,7 +17,7 @@ Some setting group used to read multiple values together, called array.
 
 - **CAN BE EMPTY** if you don't need, delete all lines under the group.
 ```
-// Empty example
+// Empty example, do not delete group name
 [ExcludeFolder]
 [PriorityIncludePattern]
 ```
