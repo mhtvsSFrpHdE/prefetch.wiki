@@ -47,4 +47,4 @@ See https://github.com/mhtvsSFrpHdE/jdbm-license/blob/main/LICENSE_JDBM
 You can either choose AGPL version or convert JDBM to compatible with what you are using.
 
 Start from 4.0.4 (not include 4.0.4), source code publish under "JDBM License" together with MIT.  
-This reduces the infectivity of open source viruses.
+This reduces the infectivity of open source license viruses.
