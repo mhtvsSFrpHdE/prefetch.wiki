@@ -282,6 +282,9 @@ Override system language detected by Qt.
 If specified translate file not found: try to load system language.  
 If system language translate file also not found: try to load English translate file.
 
+You need at least 1 valid translate file to run the program.  
+For example, en_US.
+
 String, but value should be one of the valid, case-sensitive format:
 
 - en_US
