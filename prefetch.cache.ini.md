@@ -29,7 +29,7 @@ FirefoxDll1=C:/Firefox/xul.dll
 // Key name is not start from 0
 // Key name is not continuous
 2=C:/Folder/1.log
-4="C:/Folder/I have space in file name.ico"
+4=C:/Fol der/I have space in file name.ico
 6=C:/Folder/3.dll
 ```
 
