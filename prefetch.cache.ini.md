@@ -15,7 +15,8 @@ Cached scan file result save at here.
 Good example:
 ```
 0=C:/Folder/1.log
-1="C:/Folder/I have space in file name.ico"
+1="
+C:/Fol der/I have space in file name.ico
 2=C:/Folder/3.dll
 ```
 
