@@ -42,7 +42,7 @@ No guarantee of permanent support.
 
 ## showMainWindow
 
-Show main window nomatter how [StartToTray](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#starttotray---bool) is set.
+Show main window no matter how [StartToTray](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#starttotray---bool) is set.
 
 Internal command of [expiresc](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#expiresc).  
 No guarantee of permanent support.
