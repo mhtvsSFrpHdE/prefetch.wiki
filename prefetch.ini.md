@@ -8,6 +8,8 @@ Better to start from edit installed file, or duplicate it instead of start from 
 
 After learned all the syntax, go to [Best practice](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Best-practice) wiki page to see recommended usage.
 
+See [Command line arguments](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-line-arguments#ini) if you want to use different ini name for multiple instance.
+
 ## Basic
 
 ### Optional
@@ -28,7 +30,6 @@ Some setting group used to read multiple values together, called array.
 - Key name is not matter, you can add your own, just to be unique
 - One key have one value, for multiple value, add new key for it
 
-
 ### StringArray
 
 Some setting is multiple values correspond to one key,  
@@ -42,20 +43,6 @@ often split by comma `,`, but may be exceptions exist, though.
 
 Only case-sensitive `true` or `false` is suggested value,  
 you may still try some no guarantee fancy stuff.
-
-## Command line arguments
-
-### \*.ini
-
-When start, type setting file name after `prefetch.exe` to load different settings.  
-If no ini provided, default is `prefetch.ini`.  
-All ini should place at same folder with `prefetch.exe` see details below:
-
-```
->prefetch.exe iexplore.ini
-
-new QSettings(QCoreApplication::applicationDirPath() + "/" + <your value goes here>, QSettings::IniFormat);
-```
 
 ## PrefetchFolder - Array
 
