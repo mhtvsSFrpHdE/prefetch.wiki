@@ -1,0 +1,42 @@
+# Command line arguments
+
+## \*.ini
+
+This argument **MUST BE** first argument if you plan to use it.
+
+When start, type setting file name after `prefetch.exe` to load different settings.  
+If no ini provided, default is `prefetch.ini`.  
+All ini should place at same folder with `prefetch.exe` see details below:
+
+```
+>prefetch.exe iexplore.ini
+
+new QSettings(QCoreApplication::applicationDirPath() + "/" + <your value goes here>, QSettings::IniFormat);
+```
+
+Bad example:
+
+```
+// *.ini is not the first argument
+>prefetch.exe -skipStartup iexplore.ini
+```
+
+Good example:
+
+```
+// Skip statup but do not change ini
+>prefetch.exe -skipStartup
+```
+
+```
+// Skip statup and change ini
+>prefetch.exe iexplore.ini -skipStartup
+```
+
+## skipStartup
+
+Do not run startup item. Internal command of [expiresc](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#expiresc).
+
+## showMainWindow
+
+Show main window nomatter how [StartToTray](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#starttotray---bool) is set.
