@@ -33,6 +33,13 @@ Bad example:
 >prefetch.exe -skipStartup iexplore.ini
 ```
 
+```
+// *.ini is not place at same folder with prefetch.exe
+// Or called try to use path instead of file name
+>prefetch.exe C:\OtherFolder\iexplore.ini
+>prefetch.exe ..\OtherFolder\iexplore.ini
+```
+
 ## skipStartup
 
 Do not run startup item.
