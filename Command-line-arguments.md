@@ -40,14 +40,14 @@ Bad example:
 >prefetch.exe ..\OtherFolder\iexplore.ini
 ```
 
-## skipStartup
+## -skipStartup
 
 Do not run startup item.
 
 Internal command of [expiresc](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#expiresc).  
 No guarantee of permanent support.
 
-## showMainWindow
+## -showMainWindow
 
 Show main window no matter how [StartToTray](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#starttotray---bool) is set.
 
