@@ -83,8 +83,8 @@ lang zh_CN
 
 ### pause
 
-Start from `4.1`, this command renamed to [stop](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface/_edit#stop).
+Start from `4.1`, this command renamed to [stop](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#stop).
 
 ### resume
 
-Start from `4.1`, this command renamed to [start](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface/_edit#start).
+Start from `4.1`, this command renamed to [start](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#start).
