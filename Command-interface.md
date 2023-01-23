@@ -15,21 +15,19 @@ You can crash the program if a command is misused.
 
 All command name are case-sensitive. Also available in tray menu.
 
-### pause
+### stop
 
-Try to tell software pause prefetch, equivalent to set next prefetch interval to infinity.  
-If prefetch is running, the rest of thread still in thread pool will skip to run.
+Stop running prefetch.
 
-### resume
+### start
 
-This command must run after scan folder, or make sure no active scan folder is running.  
-Otherwise, two thread will end up to access same variable,  
-finally trigger a null or array out of bounds unhandled exception to crash the software.
+Start prefetch if idle or stopped, awaiting prefetch interval will be ignored.
 
-Try to tell software resume prefetch, unfinished prefetch interval will not reserve.  
-For example, prefetch pause at interval timer 65/90 seconds,  
-after resume requested, the rest of 90-65=25 seconds will discard,  
+For example, prefetch in idle status and interval timer is 65/90 seconds,  
+after start requested, the rest of 90-65=25 seconds will discard,  
 and start a new round of prefetch immediately.
+
+Should be safe to use this command at any time, even prefetch is already running.
 
 ### traydc
 
@@ -81,3 +79,12 @@ Example:
 lang en_US
 lang zh_CN
 ```
+## Deprecated
+
+### pause
+
+Start from `4.1`, this command renamed to [stop](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface/_edit#stop).
+
+### resume
+
+Start from `4.1`, this command renamed to [start](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface/_edit#start).
