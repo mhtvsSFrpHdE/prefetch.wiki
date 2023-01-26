@@ -1,5 +1,7 @@
 # How to compile
 
+These step assume using Windows system.
+
 1. Go to [ThirdParty](https://github.com/mhtvsSFrpHdE/prefetch/blob/master/qpp/ThirdParty) folder and look at things like `*.version.txt`,  
 install these correspond version library to somewhere compiler can know.
 1. Go to [prefetch](https://github.com/mhtvsSFrpHdE/prefetch/tree/master/qpp/prefetch) folder and check `README.md`,  
