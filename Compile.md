@@ -8,7 +8,7 @@ install correspond version Qt to somewhere compiler can know.
 otherwize python is not necessary to install.
 1. Build system depends on [vscode](https://github.com/mhtvsSFrpHdE/prefetch/tree/master/qpp/prefetch/.vscode),  
 download and put these vscode config to your workspace folder.
-1. Rename [c_cpp_propertiesExample.json](https://github.com/mhtvsSFrpHdE/prefetch/blob/master/qpp/prefetch/.vscode/c_cpp_propertiesExample.json) to `c_cpp_propertiesExample.json` and modify path information inside.
+1. Rename [c_cpp_propertiesExample.json](https://github.com/mhtvsSFrpHdE/prefetch/blob/master/qpp/prefetch/.vscode/c_cpp_propertiesExample.json) to `c_cpp_properties.json` and modify path information inside.
 1. Rename [launchExample.json](https://github.com/mhtvsSFrpHdE/prefetch/blob/master/qpp/prefetch/.vscode/launchExample.json) to `launch.json` and modify path information inside.
 1. Open vscode, use build command (usually is Ctrl+Alt+B), select one of option you prefer.  
 `Qt build all release` require python to success ("collect minimal release of compiled binary"),   
