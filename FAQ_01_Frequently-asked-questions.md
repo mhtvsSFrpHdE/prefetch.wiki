@@ -2,11 +2,11 @@
 
 ## This software is bugged...
 Sign up GitHub and create new issue here: https://github.com/mhtvsSFrpHdE/prefetch/issues  
-The fact is, if you never create issue and just complaint on twitter or youtube,  
-I may never know there is a bug. I only use limited features in daily.
+The fact is, if you never create bug issue and just complaint on twitter or youtube,  
+or even live chat group, I may never know there is a bug.
 
-I also not possible to fix every bug, but at least to let me know,  
-then there is a chance. If I don't know at all, the chance will be completely zero.
+Although fix every single bug is not possible, but at least to let me know,  
+then there is a chance. If I don't know at all, the chance will be zero completely.
 
 ## Compare to other solutions
 
