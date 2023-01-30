@@ -1,7 +1,7 @@
 # Frequently asked questions
 
 ## This software is bugged...
-Sign up GitHub and create new issue here: https://github.com/mhtvsSFrpHdE/prefetch/issues
+Sign up GitHub and create new issue here: https://github.com/mhtvsSFrpHdE/prefetch/issues  
 The fact is, if you never create issue and just complaint on twitter or youtube,  
 I may never know there is a bug. I only use limited features in daily.
 
