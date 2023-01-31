@@ -123,7 +123,7 @@ this round of prefetch will be skipped and wait for next `PrefetchInterval`.
 ## SkipProcess - Array
 
 Different than `StartupItem`, these command does not support Example2.  
-CAN BE EMPTY if you don't need to skip.
+Leave empty if you don't need to skip, `AssumeProcess` will be ignored.
 
 ```
 vmware=tasklist /fo csv /nh /fi \"imagename eq vmware-vmx.exe\"
