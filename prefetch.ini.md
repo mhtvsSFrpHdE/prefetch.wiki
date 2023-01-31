@@ -69,7 +69,7 @@ QRegExp(<your value goes here>, Qt::CaseInsensitive);
 
 **READ FIRST!** -> [Array](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#array)
 
-## AfterPrefetch - Array
+## StartupItem - Array
 
 These are startup items and will only run once after first prefetch  
 in order to ensure they're startup in cached environment.
@@ -313,7 +313,7 @@ If set to `false`, window will not respond to resize.
 
 Use this config group to add custom tray menu.
 
-Same as `AfterPrefetch`, so the explorer example is suggest.  
+Same as `StartupItem`, so the explorer example is suggest.  
 Key name is the text to show in tray menu.  
 When clicked, value will send to [run](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#run) command.
 
