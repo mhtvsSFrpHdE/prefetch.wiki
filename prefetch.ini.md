@@ -99,7 +99,7 @@ explorer may look for lnk file from start menu or somewhere else,
 instead of look from working directory by first.  
 So specify the path is necessary if you don't use full path like Example 3.
 
-## SkipProcess
+## Skip
 
 Skip prefetch if cache unfriendly process are running.  
 https://github.com/mhtvsSFrpHdE/prefetch/issues/6
@@ -111,16 +111,16 @@ so this interface introduced to isolate implementation detail.
 For example, `tasklist` and its output may only suite for Windows 10 22H2.  
 Linux user may looking for `ps` or anything else.
 
-### Assume
+### AssumeProcess
 
 Before each round of prefetch start,  
-one or more command defined in `ProcessQueryTask` will run,  
+one or more command defined in `SkipProcess` will run,  
 and collect their stdout.
 
-If one of collected stdout **DID NOT** begin with `Assume`,  
+If one of collected stdout **DID NOT** begin with `AssumeProcess`,  
 this round of prefetch will be skipped and wait for next `PrefetchInterval`.
 
-## SkipProcessQueryTask - Array
+## SkipProcess - Array
 
 Different than `StartupItem`, these command does not support Example2.  
 CAN BE EMPTY if you don't need to skip.
