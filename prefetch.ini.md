@@ -102,7 +102,7 @@ So specify the path is necessary if you don't use full path like Example 3.
 ## Skip
 
 Skip prefetch if cache unfriendly process are running.  
-https://github.com/mhtvsSFrpHdE/prefetch/issues/6
+I had an example at [issue 6](https://github.com/mhtvsSFrpHdE/prefetch/issues/6).
 
 Query running process is a platform specific action,  
 software may bound to certain platform and can't port to another,  
@@ -120,14 +120,20 @@ and collect their stdout.
 If one of collected stdout **DID NOT** begin with `AssumeProcess`,  
 this round of prefetch will be skipped and wait for next `PrefetchInterval`.
 
+On Windows 10 22H2, when `tasklist` didn't match any process,  
+stdout should be `INFO: No tasks are running which match the specified criteria.`
+
 ## SkipProcess - Array
 
 Different than `StartupItem`, these command does not support Example2.  
 Leave empty if you don't need to skip, `AssumeProcess` will be ignored.
 
 ```
-vmware=tasklist /fo csv /nh /fi \"imagename eq vmware-vmx.exe\"
+// Do not start prefetch if The Witcher 3 game are running
 witcher3=tasklist /fo csv /nh /fi \"imagename eq witcher3.exe\"
+
+// Do not start prefetch if virtual machine ram > 4000000 KB are running
+tasklist /fo csv /nh /fi \"imagename eq vmware-vmx.exe\" /fi \"memusage gt 4000000\"
 ```
 
 ## Thread
