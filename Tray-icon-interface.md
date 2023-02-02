@@ -30,13 +30,3 @@ Same as https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#traydc
 ## Exit
 
 Same as https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#exit
-
-# Deprecated
-
-## Pause
-
-Same as https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#pause
-
-## Resume
-
-Same as https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#resume
