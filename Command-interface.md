@@ -79,12 +79,3 @@ Example:
 lang en_US
 lang zh_CN
 ```
-## Deprecated
-
-### pause
-
-Start from `4.1`, this command renamed to [stop](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#stop).
-
-### resume
-
-Start from `4.1`, this command renamed to [start](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#start).
