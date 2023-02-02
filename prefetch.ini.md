@@ -133,7 +133,7 @@ Leave empty if you don't need to skip, `AssumeProcess` will be ignored.
 witcher3=tasklist /fo csv /nh /fi \"imagename eq witcher3.exe\"
 
 // Do not start prefetch if virtual machine ram > 4000000 KB are running
-tasklist /fo csv /nh /fi \"imagename eq vmware-vmx.exe\" /fi \"memusage gt 4000000\"
+vmwaregt=tasklist /fo csv /nh /fi \"imagename eq vmware-vmx.exe\" /fi \"memusage gt 4000000\"
 ```
 
 ## Thread
