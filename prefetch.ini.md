@@ -173,7 +173,8 @@ You can create multiple instance for different folder types.
 Scan folder can be a really expensive operation,  
 so non-volatile ini cache is introduced in version `3.0`.  
 Turn on RescanInterval can dramatically **DECREASE** performance in some case.  
-See [Access control](https://stackoverflow.com/questions/1192951/quicker-quickest-way-to-get-number-of-files-in-a-directory-with-over-200-000) for more information.
+See [Access control](https://stackoverflow.com/questions/1192951/quicker-quickest-way-to-get-number-of-files-in-a-directory-with-over-200-000) for more information.  
+This also means regex will run again on each file if you have `PriorityIncludePattern` enabled.
 
 ### PrefetchInterval - Int
 
