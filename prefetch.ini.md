@@ -352,13 +352,17 @@ Use this config group to add custom tray menu.
 
 Same as `StartupItem`, so the explorer example is suggest.  
 Key name is the text to show in tray menu.  
-When clicked, value will send to [run](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#run) command.
+When clicked, value will send to [Command interface](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface),  
+just like if these are typed in main window.
+
+Because this is a config, escape character is required, which is main window don't.
 
 Example:
 ```
 [CustomTrayMenu]
-StartFirefox=explorer .\\Firefox.lnk
-ClearRam=explorer .\\Memreduct.lnk
+StartFirefox=run explorer .\\Firefox.lnk
+ClearRam=run explorer .\\Memreduct.lnk
+Rescan=expiresc
 ```
 
 Example with not use custom tray menu:
