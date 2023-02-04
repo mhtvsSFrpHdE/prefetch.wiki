@@ -63,7 +63,7 @@ only write request are left for disk to perform.
 
 I think the read only, then write only approach is the key to success.  
 You will notice copy files to same disk will slower than copy from another disk.  
-In this case, after prefetch, RAM is your 2nd disk.
+In this case, after prefetch, RAM is your 2nd disk to handle read part request.
 
 ## Contribute
 
