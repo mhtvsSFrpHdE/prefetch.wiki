@@ -44,6 +44,25 @@ I don't see any side effect on my gaming PC even two months has passed.
 
 https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_HDD-ultimate-performance-guide
 
+## Although not by design, why prefetch still may accelerate software startup?
+
+Typical computer software use single thread to initialize naturally,  
+even prefetch itself also use same method.  
+Program component are one depends on another and may have strict load order.
+
+So Firefox may submit one quest to read a file, later write to this file,  
+and load another, one by one, CPU also take time to process each of them.  
+During this process, disk read and write happens simultaneously,  
+and wait next request after idle from time to time.
+
+By predict files will gonna to use later,  
+prefetch use multiple thread and almost no CPU cost to read them all together,  
+this make disk busy and high efficient.  
+So when later during Firefox run,  
+only write request are left for disk to perform.
+
+I think the read only, then write only approach is the key to success.
+
 ## Contribute
 
 https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_Contribute
