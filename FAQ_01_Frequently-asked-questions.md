@@ -44,7 +44,7 @@ I don't see any side effect on my gaming PC even two months has passed.
 
 https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_HDD-ultimate-performance-guide
 
-## Although not by design, why prefetch still may accelerate software startup?
+## Why prefetch may accelerate software startup even at first time on cold boot?
 
 Typical computer software use single thread to initialize naturally,  
 even prefetch itself also use same method.  
