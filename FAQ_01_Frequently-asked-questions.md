@@ -62,7 +62,8 @@ So when later during Firefox run,
 only write request are left for disk to perform.
 
 I think the read only, then write only approach is the key to success.  
-You will notice copy files on same disk will slower than copy from another disk.
+You will notice copy files on same disk will slower than copy from another disk.  
+In this case, after prefetch, RAM is your 2nd disk.
 
 ## Contribute
 
