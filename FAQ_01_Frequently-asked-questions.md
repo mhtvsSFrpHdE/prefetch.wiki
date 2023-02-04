@@ -56,8 +56,8 @@ During this process, disk read and write happens simultaneously,
 and wait next request after idle from time to time.
 
 By predict files will gonna to use later,  
-prefetch use multiple thread and almost no CPU cost to read them all together,  
-this make disk busy and high efficient.  
+prefetch use multiple thread and almost no CPU cost to read them all together  
+as soon as possible, this make disk busy and high efficient.  
 So when later during Firefox run,  
 only write request are left for disk to perform.
 
