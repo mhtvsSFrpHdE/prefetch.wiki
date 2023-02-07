@@ -67,6 +67,8 @@ Use QRegExp as search method:
 QRegExp(<your value goes here>, Qt::CaseInsensitive);
 ```
 
+More at [Best practice](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Best-practice#version-20-way)
+
 **READ FIRST!** -> [Array](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#array)
 
 ## StartupItem - Array
