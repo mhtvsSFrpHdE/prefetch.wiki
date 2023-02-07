@@ -34,12 +34,12 @@ Now, the `prefetch.ini` should look like this:
 ```
 [PrefetchFolder]
 FirefoxAppdataLocal=C:\\Users\\<your user name>\\AppData\\Local\\Mozilla\\Firefox
-FirefoxAppdataRoaming=C:\\Users\<your user name>\\AppData\\Roaming\\Mozilla\\Firefox
+FirefoxAppdataRoaming=C:\\Users\\<your user name>\\AppData\\Roaming\\Mozilla\\Firefox
 FirefoxProgramFiles=C:\\Program Files\\Mozilla Firefox
 
 [ExcludeFolder]
 FirefoxAppdataLocal=C:\\Users\\<your user name>\\AppData\\Local\\Mozilla\\Firefox
-FirefoxAppdataRoaming=C:\\Users\<your user name>\\AppData\\Roaming\\Mozilla\\Firefox
+FirefoxAppdataRoaming=C:\\Users\\<your user name>\\AppData\\Roaming\\Mozilla\\Firefox
 FirefoxProgramFiles=C:\\Program Files\\Mozilla Firefox
 
 [PriorityIncludePattern]
