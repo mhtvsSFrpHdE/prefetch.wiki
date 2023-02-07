@@ -21,7 +21,7 @@ Use Firefox as example, download and open procmon, change filter to these:
 1. Start Firefox, wait until you feel Firefox is stopped reading disk
 1. Click save button to save csv
 1. Get [ParseProcmonLog.py](https://github.com/mhtvsSFrpHdE/prefetch/blob/master/qpp/prefetch/Tool/ParseProcmonLog.py), tested under `python 3.9.10`.
-1. Run `python ParseProcmonLog.py Logfile.CSV firefox.exe path.txt`  
+1. Run `python ParseProcmonLog.py Logfile.CSV firefox path.txt`  
     The result will save to `path.txt`, it's a regex pattern.
 1. Open `prefetch.ini`, add all Firefox program files folder  
     to both `[PrefetchFolder]` and `[ExcludeFolder]`
