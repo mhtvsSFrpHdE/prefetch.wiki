@@ -46,10 +46,12 @@ Look at the task manager, if disk utilize go to 100%, you are good to go.
 If disk utilize not go to 100%, then it's the disk to wait CPU,  
 in this case, your CPU is weak, do not enable compression.
 
-I have a fancy idea that is do `XPRESS4K (fastest and default value)` to each file,  
-once they got a modification, they will be uncompressed,  
-and never compress anymore to avoid future write fragment.  
-But this idea is not yet tested.
+If you go with new NTFS compress, LZX may fit most situation.  
+On E3 1231 V3, LZX read 318 MB/s on SSD, far faster than any HDD random read.  
+Also avoid "decompress twice", for example,  
+if file is already compressed by any algorithm, do not enable LZX.  
+Most game resource is already well packaged to improve speed,  
+so there is no need to bother with.
 
 For more information about new compress algorithm, see:  
 https://github.com/IridiumIO/CompactGUI/wiki/Important-Information  
