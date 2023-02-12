@@ -55,7 +55,7 @@ even for the first time on cold boot.
 So if a software is start only once and have no plan to restart in the future,  
 check [rocket launch](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-line-arguments#-rocketlaunch) command line argument.
 
-For example, you use a shortcut (`*.lnk`) to `prefetch firefox.ini -rocketLaunch`,  
+For example, you use a shortcut (`*.lnk`) to `prefetch.exe firefox.ini -rocketLaunch`,  
 instead of default Firefox shortcut to start Firefox.  
 You may also assign a Firefox icon for it as a complete replacement.
 
