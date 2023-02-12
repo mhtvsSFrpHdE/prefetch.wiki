@@ -46,6 +46,13 @@ FirefoxProgramFiles=C:\\Program Files\\Mozilla Firefox
 FirefoxFiles=firefox\.exe$|^(?!.*http)^(?!.*archive)^(?!.*log)^(?!.*backup)^(?!.*debug)^(?!.*crash)(.*\\.txt$|.*\\.db-journal$|.*\\.js$|.*\\.metadata$|.*\\.ico$|.*\\.db$|.*\\.tmp$|.*\\.sqlite-journal$|.*\\.baklz4$|.*\\.db-wal$|.*\\.xpi$|.*\\.list$|.*\\.default$|.*\\.files$|.*\\.DLL$|.*\\.sqlite-wal$|.*\\.dll$|.*\\.sbstore$|.*\\.css$|.*\\.dat$|.*\\.lock$|.*\\.test$|.*\\.sqlite-shm$|.*\\.json$|.*\\.log$|.*\\.ja$|.*\\.mozlz4$|.*\\.ttf$|.*\\.stash$|.*\\.little$|.*\\.jsonlz4$|.*\\.sqlite$|.*\\.mdb$|.*\\.vlpset$|.*\\.lz4$|.*\\.bin$|.*\\.filter$|.*\\.info$|.*\\.ini$)
 ```
 
+## Rocket launch
+I have [discovered](https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_01_Frequently-asked-questions#why-prefetch-may-accelerate-software-startup-even-at-first-time-on-cold-boot) that use prefetch is faster than not use prefetch,  
+even for the first time on cold boot.
+
+So if a software is start only once and have no plan to restart in the future,  
+check [rocket launch](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-line-arguments#-rocketlaunch) command line argument.
+
 ## Clear standby list
 Other real world program may abuse the standby list.  
 I had an example at [issue 6](https://github.com/mhtvsSFrpHdE/prefetch/issues/6):  
