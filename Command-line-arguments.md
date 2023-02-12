@@ -40,6 +40,12 @@ Bad example:
 >prefetch.exe ..\OtherFolder\iexplore.ini
 ```
 
+## -rocketLaunch
+
+Start prefetch, run startup item, exit.
+
+According to [this research](https://github.com/mhtvsSFrpHdE/prefetch/wiki/FAQ_01_Frequently-asked-questions#why-prefetch-may-accelerate-software-startup-even-at-first-time-on-cold-boot), some use case won't require to keep a background service.
+
 ## -skipStartup
 
 Do not run startup item.
