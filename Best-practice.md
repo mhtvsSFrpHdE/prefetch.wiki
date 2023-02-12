@@ -1,9 +1,11 @@
 # Best practice
-Since prefetch 2.0, a new work approach introduced to optimize performance.  
+Learn how do the author may use this tool.
+
+## Version 2.0 way
+Start from prefetch 2.0, a new work approach introduced to optimize performance.  
 Version 1.3 rely on manually rule, depending on software and user knowledge, result can differ.  
 For example, many files are prefetch to RAM, however the software doesn't need these files in the end.
 
-## Version 2.0 way
 There are [ExcludeFolder](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#excludefolder---array) and [PriorityIncludePattern](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#priorityincludepattern---array) to help filter out unwanted files.
 
 I found sysinternals `procmon.exe` Process Monitor,  
