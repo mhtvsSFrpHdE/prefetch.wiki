@@ -37,6 +37,10 @@ Should be safe to use this command at any time, even prefetch is already running
 
 Destroy any running status and exit, should be same as click on close window button.
 
+### startup
+
+Run startup item again.
+
 ## Basic - Advanced
 
 These command are hard to use, have higher risk to crash the program,  
