@@ -246,6 +246,17 @@ Read same file with more than 1 request adds milliseconds to an HDD.
 - `true`: Threads share same variable
 - `false`: Threads have their own variable, so no sync between cores is required
 
+### StartupItemCooldown - Int
+
+Unit in milliseconds.
+
+When use startup item and [rocket launch](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-line-arguments#-rocketlaunch) at same time,  
+startup item may not work if code run too fast (with `prefetch_performance.exe`):  
+parent process quit too fast after request start new process.
+
+Increase this value if you meet this situation.  
+Even 0 will also do the trick on some PC. Reason is unknown.
+
 ## Instance
 
 ### Name
