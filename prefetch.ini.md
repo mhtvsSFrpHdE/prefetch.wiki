@@ -371,12 +371,15 @@ just like if these are typed in main window.
 
 Because this is a config, escape character is required, which is main window don't.
 
+To send multiple command at once, insert `\n` in between.
+
 Example:
 ```
 [CustomTrayMenu]
 StartFirefox=run explorer .\\Firefox.lnk
 ClearRam=run explorer .\\Memreduct.lnk
 Rescan=expiresc
+RunNow=stop\nstartup    // <- Send "stop" then send "startup"
 ```
 
 Example with not use custom tray menu:
