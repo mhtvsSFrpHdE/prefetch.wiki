@@ -48,7 +48,7 @@ so not provided in tray menu.
 
 ### expiresc
 
-Send `pause` command and wait to idle, delete scan cache, restart prefetch.
+Send `stop` command and wait to idle, delete scan cache, restart prefetch process.
 
 This command is designed to run on idle.  
 Even by coincidence, it's allow to run during prefetch,  
@@ -57,6 +57,11 @@ There's a delay between "pause request" and "wait all done".
 
 You can either type `pause` and wait prefetch enter `Idle` status before do `expiresc`  
 to prevent GUI hang. But just don't do it during prefetch instead of try fancy stuff.
+
+When it comes to GUI wrapper development,  
+restart process may unfriendly if you are attaching stdin interface.  
+You can also stop, exit, manually delete `*.cache.ini` use your code,  
+then start prefetch and attach to it again.
 
 ## Parameter
 
