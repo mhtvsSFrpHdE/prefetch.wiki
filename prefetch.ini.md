@@ -1,7 +1,11 @@
 # prefetch.ini
 
 The program has no error detection,  
-putting wrong value in prefetch.ini will crash the program.  
+putting wrong value in prefetch.ini will crash the program.
+
+Fresh install between versions is recommended,  
+prefetch not come with ini auto update right now.  
+You can use tool like [Meld](https://meldmerge.org) or git diff to find difference and quick manually update.
 
 The program has no built-in values, leave unused values in config file even if not need to modify.  
 Better to start from edit installed file, or duplicate it instead of start from scratch.
