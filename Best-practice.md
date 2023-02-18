@@ -62,7 +62,8 @@ You may also assign a Firefox icon for it as a complete replacement.
 Try to keep only one running prefetch instance at a time to avoid resource contention.  
 If you have multiple software run on boot and rocket launch,  
 group them into one `prefetch.ini` instead of start multiple simultaneously.  
-You can also set prefetch as another prefetch's startup item, so they executed in order.
+You can also set "rocket launch prefetch" as startup item of "background daemon prefetch",  
+so they executed one after another.
 
 ## Clear standby list
 Other real world program may abuse the standby list.  
