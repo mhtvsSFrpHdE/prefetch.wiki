@@ -59,6 +59,11 @@ For example, you use a shortcut (`*.lnk`) to `prefetch.exe firefox.ini -rocketLa
 instead of default Firefox shortcut to start Firefox.  
 You may also assign a Firefox icon for it as a complete replacement.
 
+Try to keep only one running prefetch instance at a time to avoid resource contention.  
+If you have multiple software run on boot and rocket launch,  
+group them into one `prefetch.ini` instead of start multiple simultaneously.  
+You can also set prefetch as another prefetch's startup item, so they executed in order.
+
 ## Clear standby list
 Other real world program may abuse the standby list.  
 I had an example at [issue 6](https://github.com/mhtvsSFrpHdE/prefetch/issues/6):  
