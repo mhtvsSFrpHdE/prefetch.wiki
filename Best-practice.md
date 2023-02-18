@@ -54,7 +54,8 @@ even for the first time on cold boot.
 
 So if a software is start only once and have no plan to restart in the future,  
 check [rocket launch](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-line-arguments#-rocketlaunch) command line argument.  
-Use [StartToTray](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#starttotray---bool) and `prefetch_performance.exe` to further speed up.
+Use [StartToTray](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#starttotray---bool) and `prefetch_performance.exe` to speed up further,  
+because no GUI stuff is needed in a rocket launch instance.
 
 For example, you use a shortcut (`*.lnk`) to `prefetch.exe firefox.ini -rocketLaunch`,  
 instead of default Firefox shortcut to start Firefox.  
