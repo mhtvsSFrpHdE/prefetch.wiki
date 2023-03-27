@@ -72,7 +72,7 @@ https://gcc.gnu.org/wiki/InstallingGCC
   install to program directory under home directory  
   `$PWD/../gcc-4.8.2/configure LDFLAGS='--static' --enable-static --prefix=$HOME/<where to install>/GCC-4.8.2 --enable-multilib --with-system-zlib --enable-lto --enable-languages=c,c++`  
 1. Compile  
-  `make -j <thread number>  
+  `make -j <thread number>`  
   `make install`
 1. Set environment variable to replace system gcc  
   `export PATH=$HOME/<where to install>/GCC-4.8.2:$PATH`  
@@ -90,7 +90,7 @@ https://gcc.gnu.org/wiki/InstallingGCC
   `sudo dnf install fontconfig-devel freetype-devel libX11-devel libXcursor-devel libXext-devel libXfixes-devel libXft-devel libXi-devel libXrandr-devel libXrender-devel`  
 1. Tell where to install, for example `$HOME/program/Qt/4.8.7`  
   `cd qt-everywhere-opensource-src-4.8.7`  
-  `./configure -static --prefix=$HOME/program/Qt/4.8.7`  
+  `./configure -static --prefix=$HOME/<where to install>/Qt/4.8.7`  
 1. Compile  
   `gmake -j <thread number>`  
   `gmake install`
