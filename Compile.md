@@ -99,7 +99,9 @@ https://gcc.gnu.org/wiki/InstallingGCC
 
 The rest is simple, install Qt Creator with `sudo dnf install qt-creator`,  
 then open project `prefetch_qt_creator_3_4_2.pro`,  
-configure it on GUI with GCC 4.8.2 and Qt 4.8.7 mentioned above.
+configure it on GUI with GCC 4.8.2 and Qt 4.8.7 mentioned above.  
+Also check https://github.com/mhtvsSFrpHdE/prefetch/tree/master/qpp/prefetch#qmake-build-profile  
+to know how to build `prefetch_performance`, `prefetch_verbose` other than just `prefetch`.
 
 Compiled binary should be static and be able to copy and run on Fedora 37.  
 The `prefetch.ini` and `translate` folder is still needed to put together with binary.
