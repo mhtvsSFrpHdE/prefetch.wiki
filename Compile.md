@@ -104,6 +104,9 @@ configure it on GUI with GCC 4.8.2 and Qt 4.8.7 mentioned above.
 Compiled binary should be static and be able to copy and run on Fedora 37.  
 The `prefetch.ini` and `translate` folder is still needed to put together with binary.
 
+In the meanwhile, drag compiled Qt to Fedora 37 will not work because you don't have old version  
+`fontconfig-devel freetype-devel libX11-devel libXcursor-devel libXext-devel libXfixes-devel libXft-devel libXi-devel libXrandr-devel libXrender-devel`
+
 # Compile option
 
 These option can either modify compile DEFINES or the file itself directly.  
