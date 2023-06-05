@@ -105,6 +105,33 @@ explorer may look for lnk file from start menu or somewhere else,
 instead of look from working directory by first.  
 So specify the path is necessary if you don't use full path like Example 3.
 
+## CustomTrayMenu - Array
+
+Use this config group to add custom tray menu.
+
+Same as `StartupItem`, so the explorer example is suggest.  
+Key name is the text to show in tray menu.  
+When clicked, value will send to [Command interface](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface),  
+just like if these are typed in main window.
+
+Because this is a config, escape character is required, which is main window don't.
+
+To send multiple command at once, insert `\n` in between.
+
+Example:
+```
+[CustomTrayMenu]
+StartFirefox=run explorer .\\Firefox.lnk
+ClearRam=run explorer .\\Memreduct.lnk
+Rescan=expiresc
+RunNow=stop\nstartup    // <- Send "stop" then send "startup"
+```
+
+Example with not use custom tray menu:
+```
+[CustomTrayMenu]
+```
+
 ## Skip
 
 Skip prefetch if cache unfriendly process are running.  
@@ -144,6 +171,14 @@ vmwaregt=tasklist /fo csv /nh /fi \"imagename eq vmware-vmx.exe\" /fi \"memusage
 
 ## Thread
 
+### PrefetchInterval - Int
+
+Seconds, set to 60 for prefetch every minute.  
+Of course, the prefetch interval is as long as possible until you hit a lot of cache miss.  
+You may want to try value from low, then double the value every day to close to the limit.
+
+For example, 90 -> 180 -> 360...
+
 ### MaxThreadCount - Int
 
 Set to 0 to use all available CPU cores.
@@ -181,14 +216,6 @@ so non-volatile ini cache is introduced in version `3.0`.
 Turn on RescanInterval can dramatically **DECREASE** performance in some case.  
 See [Access control](https://stackoverflow.com/questions/1192951/quicker-quickest-way-to-get-number-of-files-in-a-directory-with-over-200-000) for more information.  
 This also means regex will run again on each file if you have `PriorityIncludePattern` enabled.
-
-### PrefetchInterval - Int
-
-Seconds, set to 60 for prefetch every minute.  
-Of course, the prefetch interval is as long as possible until you hit a lot of cache miss.  
-You may want to try value from low, then double the value every day to close to the limit.
-
-For example, 90 -> 180 -> 360...
 
 ### ReadThreadPriority
 
@@ -250,7 +277,7 @@ Read same file with more than 1 request adds milliseconds to an HDD.
 - `true`: Threads share same variable
 - `false`: Threads have their own variable, so no sync between cores is required
 
-### StartupItemCooldown - Int
+### ProcessStartCooldown - Int
 
 Unit in milliseconds.
 
@@ -345,7 +372,7 @@ Example:
   `qGuiApplication->applicationDirPath() + "/foo/prefetch"`  
   `C:\Prefetch\foo\prefetch`
 
-## MainWindow
+## Instance_MainWindow
 
 ### Position - StringArray Optional
 
@@ -363,30 +390,3 @@ If set to `true`, you can drag on window border to resize.
 When resize, most UI element should scale with new size.
 
 If set to `false`, window will not respond to resize.
-
-## CustomTrayMenu - Array
-
-Use this config group to add custom tray menu.
-
-Same as `StartupItem`, so the explorer example is suggest.  
-Key name is the text to show in tray menu.  
-When clicked, value will send to [Command interface](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface),  
-just like if these are typed in main window.
-
-Because this is a config, escape character is required, which is main window don't.
-
-To send multiple command at once, insert `\n` in between.
-
-Example:
-```
-[CustomTrayMenu]
-StartFirefox=run explorer .\\Firefox.lnk
-ClearRam=run explorer .\\Memreduct.lnk
-Rescan=expiresc
-RunNow=stop\nstartup    // <- Send "stop" then send "startup"
-```
-
-Example with not use custom tray menu:
-```
-[CustomTrayMenu]
-```
