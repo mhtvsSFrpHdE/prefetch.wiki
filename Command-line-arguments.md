@@ -59,3 +59,12 @@ Show main window no matter how [StartToTray](https://github.com/mhtvsSFrpHdE/pre
 
 Internal command of [expiresc](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface#expiresc).  
 No guarantee of permanent support.
+
+## -scanOnly
+
+While debug and optimize scan results, it's not necessary to actually read files.
+When `-scanOnly`, skip read but run regex only.
+
+Notice that `-scanOnly` still try to open the file,  
+so you can know if a file is not accessible.  
+A simple test show `file.open()` without read indeed read less MB from disk than scan and read.
