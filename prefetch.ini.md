@@ -3,10 +3,6 @@
 The program has no error detection,  
 putting wrong value in prefetch.ini will crash the program.
 
-Fresh install between versions is recommended,  
-prefetch not come with ini auto update right now.  
-You can use tool like [Meld](https://meldmerge.org) or git diff to find difference and quick manually update.
-
 The program has no built-in values, leave unused values in config file even if not need to modify.  
 Better to start from edit installed file, or duplicate it instead of start from scratch.
 
@@ -51,9 +47,7 @@ you may still try some no guarantee fancy stuff.
 ## PrefetchFolder - Array
 
 Folders to prefetch.  
-**READ FIRST!** -> [Array](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#array) and:
-
-- Path splitter must be escaped, like `C:\\`
+**READ FIRST!** -> [Array](https://github.com/mhtvsSFrpHdE/prefetch/wiki/prefetch.ini#array)
 
 ## ExcludeFolder - Array
 
@@ -83,19 +77,18 @@ in order to ensure they're startup in cached environment.
 Same as `PrefetchFolder` and something to notice:
 
 ```
-Example1=\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" https://www.mozilla.org
-Example2=explorer .\\Firefox.lnk
-Example3=explorer C:\\Firefox.lnk
+Example1="C:\Program Files\Mozilla Firefox\firefox.exe" https://www.mozilla.org
+Example2=explorer .\Firefox.lnk
+Example3=explorer C:\Firefox.lnk
 ```
 
-Example1 shows how do you put space in exe path and pass arguments,  
-a lot things required to escape `\"` properly.
+Example1 shows how do you put space in exe path and pass arguments.
 
 Example2 shows a smart way to isolate details from `prefetch`:
 
 - Create or copy a lnk shortcut along with `prefetch.exe`
 - Remove space from lnk name
-- Write `explorer .\\` before lnk name in `prefetch.ini`
+- Write `explorer .\` before lnk name in `prefetch.ini`
 
 If you use Task Scheduler, remeber to specify `Start in (optional)` under Action,  
 a folder where `prefetch.exe` is stored, or Example 2 will not work for unknown reason.
@@ -103,13 +96,19 @@ a folder where `prefetch.exe` is stored, or Example 2 will not work for unknown 
 Start from Windows 10 22H2,  
 explorer may look for lnk file from start menu or somewhere else,  
 instead of look from working directory by first.  
-So specify the path is necessary if you don't use full path like Example 3.
+So specify the path is necessary if you don't use full path.
+
+Example 3 shows Example2 with full path.
 
 ## CustomTrayMenu - Array
 
 Use this config group to add custom tray menu.
 
-Same as `StartupItem`, so the explorer example is suggest.  
+Same as `StartupItem`, but you need to escape every special character.  
+```
+Example1=\"C:\\Program Files\\Mozilla Firefox\\firefox.exe\" https://www.mozilla.org
+```
+The explorer example is suggest.  
 Key name is the text to show in tray menu.  
 When clicked, value will send to [Command interface](https://github.com/mhtvsSFrpHdE/prefetch/wiki/Command-interface),  
 just like if these are typed in main window.
