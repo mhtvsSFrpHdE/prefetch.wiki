@@ -406,3 +406,6 @@ and `6.0` or above may use `ConfigVersion=1`,
 `6.0` can update from `0` to `1`, but `5.0` does not support version `1`.  
 Do not put `ConfigVersion=1` to prefetch `5.0` install folder.  
 Config update is one-way from low to high.
+
+`prefetch_performance` will not check and update config version.  
+In this case, use `prefetch` to run at least one time and close to trigger config update.
