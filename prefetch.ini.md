@@ -389,3 +389,20 @@ If set to `true`, you can drag on window border to resize.
 When resize, most UI element should scale with new size.
 
 If set to `false`, window will not respond to resize.
+
+## MetaData
+
+### ConfigVersion - Int
+
+`5.0` and above add support to update old version config at ini change,  
+so you don't need to fresh install or merge change manually anymore.
+
+If you use tools to generate ini automatically,  
+make sure your config version and config template  
+match main program version you're gonna to use.
+
+For example, prefetch `5.0` use `ConfigVersion=0`,  
+and `6.0` or above may use `ConfigVersion=1`,  
+`6.0` can update from `0` to `1`, but `5.0` does not support version `1`.  
+Do not put `ConfigVersion=1` to prefetch `5.0` install folder.  
+Config update is one-way from low to high.
